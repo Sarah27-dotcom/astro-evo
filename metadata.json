@@ -1,0 +1,5 @@
+{
+  "name": "Astro-Evo",
+  "description": "Astrobiology simulator that generates alien creatures based on planet parameters using Gemini AI.",
+  "requestFramePermissions": []
+}
